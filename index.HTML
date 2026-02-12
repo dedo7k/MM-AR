@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MM AR CONDICIONADO - Especialistas em Ar-Condicionado Automotivo</title>
+    <meta name="description" content="Serviços profissionais de ar-condicionado automotivo. Agende online, veja preços e escolha data/horário.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Menu Fixo -->
+    <header class="menu-fixo">
+        <div class="container">
+            <h1>MM AR CONDICIONADO</h1>
+            <nav>
+                <a href="#hero">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#agendamento">Agendamento</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <h2>Especialistas em Ar-Condicionado Automotivo</h2>
+            <p>Manutenção, reparo e instalação. Agende online agora!</p>
+            <a href="#agendamento" class="btn">Agendar Serviço</a>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="servico-lista">
+                <div class="servico">
+                    <h3>Manutenção Básica</h3>
+                    <p>Verificação e limpeza do sistema.</p>
+                    <p class="preco">R$ 50,00</p>
+                </div>
+                <div class="servico">
+                    <h3>Reparo Completo</h3>
+                    <p>Diagnóstico e reparo de falhas.</p>
+                    <p class="preco">R$ 150,00</p>
+                </div>
+                <div class="servico">
+                    <h3>Instalação de Novo Sistema</h3>
+                    <p>Instalação profissional.</p>
+                    <p class="preco">R$ 300,00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sistema de Agendamento -->
+    <section id="agendamento" class="agendamento">
+        <div class="container">
+            <h2>Agende Seu Serviço</h2>
+            <form id="form-agendamento">
+                <label for="servico">Escolha o Serviço:</label>
+                <select id="servico" required>
+                    <option value="">Selecione...</option>
+                    <option value="Manutenção Básica">Manutenção Básica - R$ 50,00</option>
+                    <option value="Reparo Completo">Reparo Completo - R$ 150,00</option>
+                    <option value="Instalação de Novo Sistema">Instalação de Novo Sistema - R$ 300,00</option>
+                </select>
+                
+                <p id="valor">Valor: R$ 0,00</p>
+                
+                <label for="data">Escolha a Data:</label>
+                <input type="date" id="data" required>
+                
+                <label for="horario">Escolha o Horário:</label>
+                <select id="horario" required>
+                    <option value="">Selecione...</option>
+                    <option value="09:00">09:00</option>
+                    <option value="10:00">10:00</option>
+                    <option value="11:00">11:00</option>
+                    <option value="14:00">14:00</option>
+                    <option value="15:00">15:00</option>
+                    <option value="16:00">16:00</option>
+                    <option value="17:00">17:00</option>
+                </select>
+                
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+                
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" required>
+                
+                <button type="submit" class="btn">Confirmar Agendamento</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20saber%20mais%20sobre%20seus%20serviços." class="whatsapp-btn" target="_blank">
+        <img src="https://img.icons8.com/color/48/whatsapp.png" alt="WhatsApp">
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
